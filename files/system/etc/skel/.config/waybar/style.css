@@ -1,0 +1,29 @@
+* {
+  font-family: "JetBrains Mono", sans-serif;
+  font-size: 13px;
+}
+window#waybar {
+  background: rgba(18, 20, 28, 0.82);
+  border: 1px solid rgba(157, 210, 255, 0.25);
+  border-radius: 14px;
+  color: #e6edf3;
+}
+#custom-dos {
+  background: #3186ff;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 4px 12px;
+  margin: 4px;
+  border-radius: 10px;
+}
+#workspaces button {
+  color: #9aa0a6;
+  padding: 0 8px;
+}
+#workspaces button.active {
+  color: #9dd2ff;
+  font-weight: bold;
+}
+#clock, #pulseaudio, #network, #tray {
+  padding: 0 12px;
+}

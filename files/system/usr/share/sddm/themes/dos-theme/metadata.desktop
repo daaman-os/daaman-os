@@ -1,0 +1,6 @@
+[SddmGreeterTheme]
+Name=Daaman OS
+Description=Dark glass login theme for Daaman OS
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf

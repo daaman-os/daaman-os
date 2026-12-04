@@ -1,0 +1,28 @@
+window {
+  margin: 0px;
+  border: 1px solid rgba(157, 210, 255, 0.30);
+  border-radius: 16px;
+  background-color: rgba(18, 20, 28, 0.90);
+  font-family: "JetBrains Mono", sans-serif;
+  font-size: 14px;
+}
+#input {
+  margin: 12px;
+  padding: 8px 12px;
+  border: 1px solid rgba(157, 210, 255, 0.20);
+  border-radius: 10px;
+  color: #e6edf3;
+  background-color: rgba(30, 34, 46, 0.85);
+}
+#outer-box {
+  margin: 6px;
+}
+#entry {
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: #e6edf3;
+}
+#entry:selected {
+  background-color: #3186ff;
+  color: #ffffff;
+}
