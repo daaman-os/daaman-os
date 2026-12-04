@@ -6,6 +6,9 @@ jobs:
   build-iso:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
       - name: Free disk space
         uses: jlumbroso/free-disk-space@main
         with:
@@ -21,6 +24,7 @@ jobs:
         id: build-iso
         uses: osbuild/bootc-image-builder-action@main
         with:
+          config-file: ./iso-config.toml
           image: ghcr.io/daaman-os/daaman-os:latest
           rootfs: btrfs
           types: |
