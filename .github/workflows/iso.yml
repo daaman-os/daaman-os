@@ -1,0 +1,32 @@
+name: Build Daaman OS ISO
+on:
+  workflow_dispatch:
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Maximize build space
+        uses: easimon/maximize-build-space@v10
+        with:
+          root-reserve-mb: 4096
+          swap-size-mb: 1024
+          remove-dotnet: 'true'
+          remove-android: 'true'
+          remove-haskell: 'true'
+          remove-codeql: 'true'
+
+      - name: Build ISO
+        id: build-iso
+        uses: osbuild/bootc-image-builder-action@main
+        with:
+          image: ghcr.io/daaman-os/daaman-os:latest
+          rootfs: btrfs
+          types: |
+            anaconda-iso
+
+      - name: Upload ISO Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daaman-os-iso
+          path: ${{ steps.build-iso.outputs.output-directory }}
